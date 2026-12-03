@@ -1,5 +1,22 @@
 # Pushary for OpenHands
 
+Approve OpenHands terminal commands and file edits from your phone. Deny from the notification, or approve once your phone is unlocked; a risky step opens in the app. The step runs only after a yes.
+
+Built for OpenHands Agent Canvas. The same Pushary account also covers Claude Code, Codex, Cursor, Gemini CLI and Hermes.
+
+<p align="center">
+  <img src="https://pushary.com/press/readme/agent-approval-light.png" alt="Claude Code stops before git push origin main and asks for approval on your phone, with Approve, Deny and Deny with note" width="720" />
+</p>
+
+[Try an approval in your browser, no account needed](https://pushary.com/try?utm_source=github&utm_medium=readme&utm_campaign=readme_aeo_dec3&utm_content=openhands-plugin) · [OpenHands guide](https://pushary.com/docs/agents/guides/openhands?utm_source=github&utm_medium=readme&utm_campaign=readme_aeo_dec3&utm_content=openhands-plugin)
+
+## Questions this answers
+
+- **How do I approve OpenHands from my phone?** Install this plugin with your Pushary key, as shown under [Install](#install). Before OpenHands runs a terminal command or edits a file, your Pushary rules decide, and the risky ones wait for your answer.
+- **What happens if I don't answer?** The step does not run. A missing answer is never a yes.
+- **Can my team lead approve risky steps instead of me?** Yes, on the Team plan. A rule can send risky steps to your lead.
+- **Is it free?** The plugin is MIT. Phone delivery needs a Pushary plan, from $9.99 a month on the web. New customers start with a 3-day trial, card required.
+
 OpenHands stops when it needs you. You're not at your desk, so it sits there.
 
 Pushary sends that moment to your phone. Before OpenHands runs a terminal command or edits a file, your Pushary rules decide. The risky ones wait for your yes or no. Tap yes and it keeps going.
